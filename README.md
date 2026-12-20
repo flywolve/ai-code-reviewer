@@ -2,8 +2,6 @@
 
 AI 驱动的代码审查 CLI 工具：对 **Git diff** 或**单个代码文件**调用大模型，自动发现潜在缺陷并给出结构化修复建议。
 
-> 一句话：`ai-review` 帮你把"人肉 code review"变成一句命令。
-
 ## ✨ 特性
 
 - 🎯 **零配置开箱即用**：默认接 DeepSeek，也支持 OpenAI / 通义千问 / 本地 Ollama 等任意 OpenAI 兼容接口
